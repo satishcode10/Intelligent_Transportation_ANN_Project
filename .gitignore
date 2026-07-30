@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Large datasets
+data/*.csv
+data/*.zip
+data/*.xlsx
+
+# Trained models
+models/*.h5
+models/*.keras
+models/*.pkl
+
+# Outputs
+outputs/
